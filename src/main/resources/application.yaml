@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: Learning Spring Ai
+
+  ai:
+    openai:
+      api-key: ${GROQ_API_KEY}
+
+      base-url: https://api.groq.com/openai/v1
+
+      chat:
+        options:
+          model: llama-3.1-8b-instant
+
+server:
+  error:
+    include-message: always
+
+
+
+
